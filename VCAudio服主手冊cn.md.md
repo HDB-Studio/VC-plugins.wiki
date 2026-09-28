@@ -8,6 +8,7 @@
 
 ## 目錄
 
+0. English version: [VCAudio Server Owner's Guide](VCAudio服主手冊en.md)
 1. [VCAudio 是什麼](#1-vcaudio-是什麼)
 2. [安裝前準備](#2-安裝前準備)
 3. [安裝與首次啟用](#3-安裝與首次啟用)
