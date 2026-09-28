@@ -13,7 +13,8 @@ VC 系列的入口頁。目前有 **2 支插件**，之後會陸續增加其他�
 
 | 文件 | 給誰看 |
 |------|--------|
-| [服主手冊](VCAudio服主手冊.md) | 服主／管理團隊：安裝、啟用、每條指令、控制端、常見問題 |
+| [服主手冊cn](VCAudio服主手冊cn.md) | 服主／管理團隊：安裝、啟用、每條指令、控制端、常見問題 |
+| [Admin Manual en](VCAudio服主手冊en.md) | Server owner/admin team: Install, activate, each command, control panel, FAQ |
 
 ---
 
