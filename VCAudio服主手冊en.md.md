@@ -6,7 +6,7 @@
 >
 > Applies to: VCAudio 1.0.0
 
-繁體中文版：[VCAudio 服主使用手冊](服主手冊.md)
+中文版：[VCAudio 服主使用手冊](服主手冊.md)
 
 ---
 
